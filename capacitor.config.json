@@ -1,0 +1,6 @@
+{
+  "appId": "com.ledgersnap.app",
+  "appName": "LedgerSnap",
+  "webDir": "dist",
+  "android": { "allowMixedContent": false }
+}
